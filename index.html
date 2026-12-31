@@ -124,6 +124,9 @@ h1,h2,h3{font-weight:700}
 .fc{align-items:baseline}.by{align-items:baseline}.by b{line-height:1}
 .w.fc{padding-right:20px}.by b{font-family:inherit;font-size:1rem;font-weight:700;background:none;color:#a86f00;-webkit-background-clip:border-box;background-clip:border-box;padding:0}:root[data-theme=black] .by b{color:#f5b400}
 footer{padding-bottom:96px}
+footer,:root footer{padding:22px 0 12px}footer h3{margin:0 0 4px;font-size:1.05rem}footer p{margin:4px 0 0;line-height:1.45;font-size:.92rem}footer .fb svg,footer .fb svg.ft{width:52px}.fc,:root .fc{margin-top:12px;padding-top:10px}
+main>section:last-of-type{padding-bottom:28px}.float.off,:root .float.off{opacity:0;pointer-events:none}
+@media(max-width:700px){footer,:root footer{padding:18px 0 14px}.fr{gap:12px}}
 </style></head><body>
 <div class="top"><div class="w"><span>📍 Banglabandha, Tetulia, Panchagarh</span><a href="https://wa.me/8801710888092">📞 Call / WhatsApp: <b>01710888092</b></a></div></div>
 <header><nav class="w"><a class="logo" href="#home"><svg viewBox="10 36 450 120" style="width:200px" role="img" aria-label="Roja Enterprise"><g transform="translate(206,0) scale(-1,1)"><g transform="translate(20,20)"><g transform="rotate(-22 92 92)"><path d="M14 52H98L92 92H24Z" fill="#f28c0f"/><path d="M30 60l4 24M52 60v24M74 60l-3 24" stroke="#fff" stroke-width="5"/></g><g fill="#7a848d"><path d="M0 112l12-18 14 6-2 12z"/><path d="M14 94l6-20 16 4 2 16-12 6z"/><path d="M26 112l8-14 16 2 4 12z"/></g><path d="M108 62h34l24 30v22h-58z" fill="var(--ink)"/><path d="M118 70h20l15 20h-35z" fill="#cfe6fb"/><rect x="42" y="104" width="124" height="10" fill="var(--ink)"/><circle cx="70" cy="120" r="15" fill="var(--ink)"/><circle cx="70" cy="120" r="5.7" fill="var(--head)"/><circle cx="100" cy="120" r="15" fill="var(--ink)"/><circle cx="100" cy="120" r="5.7" fill="var(--head)"/><circle cx="146" cy="120" r="15" fill="var(--ink)"/><circle cx="146" cy="120" r="5.7" fill="var(--head)"/></g></g><text x="214" y="108" style="font-family:'Baloo Da 2',Arial,sans-serif;font-weight:800" font-size="64" letter-spacing="3" fill="var(--ink)">ROJA</text><text x="216" y="144" textLength="232" lengthAdjust="spacing" style="font-family:'Baloo Da 2',Arial,sans-serif;font-weight:800" font-size="26" fill="#e07c00">ENTERPRISE</text></svg></a><span class="menu"><a href="#home">Home</a><a href="#products">Products</a><a href="#about">About Us</a><a href="#contact">Contact</a></span><span class="right"><button type="button" id="th" class="ib"><i></i><span></span></button><button type="button" id="ab" class="ib acc">👤 <span>Login</span></button><a class="btn" href="#order">Order Now</a></span></nav></header>
@@ -227,6 +230,7 @@ const go=()=>{if(location.hash===h)show();else location.hash=h};
 clearTimeout(timer);if(calm){go();return}
 fade(true);timer=setTimeout(go,300)});
 route();fill();
+if(window.IntersectionObserver)new IntersectionObserver(([x])=>document.querySelector('.float').classList.toggle('off',x.isIntersecting)).observe(document.querySelector('.fc'));
 const pshut=()=>{$('pm').hidden=true;$('po').focus()};
 $('po').onclick=()=>{$('pm').hidden=false;$('pc').focus()};
 $('pc').onclick=pshut;$('pm').onclick=e=>{if(e.target===$('pm'))pshut()};
